@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reseñas y Casos de Éxito | Mentor Bridge</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body style="padding-top: 80px;">
+    <!-- Navbar -->
+    <nav class="navbar" style="box-shadow: var(--shadow-md);">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">
+                <i class="fa-solid fa-bridge"></i> Mentor<span>Bridge</span>
+            </a>
+            <div class="nav-links">
+                <a href="../index.html">Inicio</a>
+                <a href="../index.html#como-funciona">El Proceso</a>
+                <a href="../index.html#beneficios">Beneficios</a>
+                <a href="mentores.html">Consejeros</a>
+                <a href="resenas.html" style="color: var(--primary); font-weight: 600;">Reseñas</a>
+            </div>
+            <div class="nav-actions">
+                <button class="btn btn-outline" onclick="openModal('login')">Acceder</button>
+            </div>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()"><i class="fa-solid fa-bars"></i></button>
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="../index.html">Inicio</a>
+                <a href="mentores.html">Consejeros</a>
+                <a href="resenas.html">Reseñas</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Head -->
+    <header class="page-header bg-light" style="padding: 4rem 0; border-bottom: 1px solid var(--border);">
+        <div class="container text-center">
+            <h1>Evaluaciones de Desempeño</h1>
+            <p style="max-width: 700px; margin: 0 auto;">Transparencia y aseguramiento de calidad. Consulte los resultados tabulados de las sesiones de mentoría proporcionadas por nuestra red ejecutiva.</p>
+        </div>
+    </header>
+
+    <!-- Reviews Section -->
+    <section style="padding: 4rem 0;">
+        <div class="container">
+            <div class="reviews-grid" id="reviews-container" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 1.5rem;">
+                <!-- Review Cards generated via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- JS -->
+    <script src="../js/main.js"></script>
+    <script src="../js/resenas.js"></script>
+</body>
+</html>

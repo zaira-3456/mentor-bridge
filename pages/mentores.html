@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Directorio de Consejeros | Mentor Bridge</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body style="padding-top: 80px;">
+    <!-- Navbar -->
+    <nav class="navbar" style="box-shadow: var(--shadow-md);">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">
+                <i class="fa-solid fa-bridge"></i> Mentor<span>Bridge</span>
+            </a>
+            <div class="nav-links">
+                <a href="../index.html">Inicio</a>
+                <a href="../index.html#como-funciona">El Proceso</a>
+                <a href="../index.html#beneficios">Beneficios</a>
+                <a href="mentores.html" style="color: var(--primary); font-weight: 600;">Consejeros</a>
+                <a href="resenas.html">Reseñas</a>
+            </div>
+            <div class="nav-actions">
+                <button class="btn btn-outline" onclick="openModal('login')">Acceder</button>
+            </div>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()"><i class="fa-solid fa-bars"></i></button>
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="../index.html">Inicio</a>
+                <a href="mentores.html">Consejeros</a>
+                <a href="resenas.html">Reseñas</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mentors Head -->
+    <header class="page-header bg-light" style="padding: 4rem 0; border-bottom: 1px solid var(--border);">
+        <div class="container text-center">
+            <h1>Directorio de Consejeros</h1>
+            <p style="max-width: 700px; margin: 0 auto;">Identifique al ejecutivo ideal para escalar su estrategia corporativa. Filtre nuestra red de talento avalado por industria, experiencia y honorarios.</p>
+        </div>
+    </header>
+
+    <!-- Mentors Section -->
+    <section class="mentors-section" style="padding: 3rem 0 5rem;">
+        <div class="container">
+            <div class="section-header-flex">
+                <div class="title-area">
+                    <h3 style="margin: 0; font-size: 1.25rem;">Resultados disponibles</h3>
+                </div>
+                <div class="filters">
+                    <select class="form-select filter-select" id="category-filter">
+                        <option value="all">Todas las áreas</option>
+                        <option value="negocios">Desarrollo de Negocios & Operaciones</option>
+                        <option value="tecnologia">Tecnología, Sistemas & IT</option>
+                        <option value="finanzas">Área de Gestión Financiera</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="mentors-grid" id="mentors-container">
+                <!-- Mentor Cards generated via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Modals -->
+    <div class="modal-overlay" id="modal-overlay">
+        <!-- Generic forms for Login/Register -->
+        <div class="modal-content card" id="form-modal">
+            <div class="modal-header">
+                <h2 id="modal-title">Acceso al Portal</h2>
+                <button class="close-modal" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="modal-body">
+                <p id="modal-subtitle" class="modal-desc">Ingrese sus credenciales</p>
+                <form id="simulation-form" onsubmit="handleFormSubmit(event)">
+                    <div class="form-group">
+                        <label>Correo electrónico institucional</label>
+                        <input type="email" required placeholder="nombre@empresa.com">
+                    </div>
+                    <div class="form-group" id="password-group">
+                        <label>Contraseña</label>
+                        <input type="password" required placeholder="••••••••">
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block" id="modal-submit-btn">Ingresar</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Success Toast simulation -->
+        <div class="modal-content card hidden" id="success-modal" style="text-align: center; padding: 40px;">
+            <div class="success-icon" style="font-size: 3rem; color: #15803d; margin-bottom: 20px;">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h2>Operación Exitosa</h2>
+            <button class="btn btn-primary" onclick="closeModal()">Cerrar Ventana</button>
+        </div>
+    </div>
+
+    <!-- Booking Modal -->
+    <div class="modal-overlay" id="booking-modal-overlay">
+        <div class="modal-content card booking-modal">
+            <div class="modal-header">
+                <h2>Programar Consultoría</h2>
+                <button class="close-modal" onclick="closeBookingModal()"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="modal-body">
+                <div class="consultant-summary" id="booking-mentor-details">
+                    <!-- Injected via JS -->
+                </div>
+                <form onsubmit="handleBookingSubmit(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Fecha Propuesta</label>
+                            <input type="date" required min="2026-03-12">
+                        </div>
+                        <div class="form-group">
+                            <label>Bloque Horario</label>
+                            <select required>
+                                <option value="">Seleccione...</option>
+                                <option value="am">Matutino (09:00 - 13:00)</option>
+                                <option value="pm">Vespertino (14:00 - 18:00)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Objetivos de la Sesión</label>
+                        <textarea required placeholder="Breve descripción ejecutiva..." rows="3"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Confirmar Cita</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- JS -->
+    <script src="../js/main.js"></script>
+    <script src="../js/mentores.js"></script>
+</body>
+</html>

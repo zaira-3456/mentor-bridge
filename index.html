@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mentor Bridge | Excelencia en Consultoría Profesional</title>
+    <meta name="description" content="Plataforma de consultoría que conecta profesionales con amplia trayectoria corporativa y jóvenes talentos para sesiones de mentoría estratégica.">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-bridge"></i> Mentor<span>Bridge</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="#como-funciona">El Proceso</a>
+                <a href="#beneficios">Beneficios</a>
+                <a href="pages/mentores.html">Consejeros</a>
+                <a href="pages/resenas.html">Reseñas</a>
+            </div>
+            <div class="nav-actions">
+                <button class="btn btn-outline" onclick="openModal('login')">Acceder</button>
+                <button class="btn btn-primary" onclick="openModal('register')">Crear Cuenta</button>
+            </div>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()"><i class="fa-solid fa-bars"></i></button>
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="index.html">Inicio</a>
+                <a href="#como-funciona">El Proceso</a>
+                <a href="#beneficios">Beneficios</a>
+                <a href="pages/mentores.html">Consejeros</a>
+                <a href="pages/resenas.html">Reseñas</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge">Red de Consultoría Premier</span>
+                <h1>Vinculando <span>experiencia directiva</span> con el futuro empresarial</h1>
+                <p>Facilitamos sesiones de consultoría y mentoría entre líderes corporativos retirados y la nueva generación de profesionales y emprendedores.</p>
+                <div class="hero-buttons">
+                    <a href="pages/mentores.html" class="btn btn-primary btn-large">Buscar Consejero</a>
+                    <button class="btn btn-outline btn-large" onclick="openModal('registerMentor')">Postularse como Mentor</button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">+500</span>
+                        <span class="stat-text">Directivos</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">4.9/5</span>
+                        <span class="stat-text">Satisfacción</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">+2,000</span>
+                        <span class="stat-text">Horas de consultoría</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32b7?q=80&w=800&auto=format&fit=crop" alt="Consultoría corporativa" class="hero-main-img">
+                <div class="floating-card prof-card">
+                    <div class="card-header">
+                        <img src="https://images.unsplash.com/photo-1581579186913-45ac3e6efe93?q=80&w=150&auto=format&fit=crop" alt="Consultor retirado" class="sm-avatar">
+                        <div>
+                            <h4>Ing. Roberto Gómez</h4>
+                            <p>Ex-CEO, Sector Logístico</p>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div class="metric"><i class="fa-solid fa-star"></i> 5.0 Excelente</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Value Proposition -->
+    <section id="beneficios" class="problem-solution bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Valor Mutuo y Sinergia</h2>
+                <p>Nuestra plataforma estructura el intercambio de conocimiento bidireccional</p>
+            </div>
+            <div class="dual-value">
+                <div class="card corp-card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-chart-line"></i></div>
+                    <h3>Para Profesionales y Emprendedores</h3>
+                    <p>Acceso directo a capital intelectual y experiencia práctica acumulada por décadas. Optimice la toma de decisiones, mitigue riesgos y acelere el crecimiento de sus proyectos mediante asesoría estratégica a un costo accesible.</p>
+                    <ul class="benefit-list">
+                        <li><i class="fa-solid fa-check"></i> Orientación experta validada</li>
+                        <li><i class="fa-solid fa-check"></i> Expansión de visión estratégica</li>
+                        <li><i class="fa-solid fa-check"></i> Flexibilidad de horarios</li>
+                    </ul>
+                </div>
+                <div class="card corp-card">
+                    <div class="icon-wrapper highlight"><i class="fa-solid fa-handshake"></i></div>
+                    <h3>Para Ejecutivos Retirados</h3>
+                    <p>Mantenga su vigencia intelectual y capitalice su trayectoria profesional. Mentor Bridge le proporciona una plataforma estructurada para compartir su legado, impactar en nuevas empresas y generar ingresos complementarios de forma flexible.</p>
+                    <ul class="benefit-list">
+                        <li><i class="fa-solid fa-check"></i> Transferencia de conocimiento</li>
+                        <li><i class="fa-solid fa-check"></i> Propósito y comunidad</li>
+                        <li><i class="fa-solid fa-check"></i> Gestión de agenda propia</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="como-funciona" class="how-it-works container">
+        <div class="section-title">
+            <h2>Metodología de Conexión</h2>
+            <p>Proceso estandarizado para garantizar sesiones productivas</p>
+        </div>
+        <div class="steps-container">
+            <div class="process-step">
+                <div class="step-icon"><i class="fa-solid fa-users-viewfinder"></i></div>
+                <div class="step-content">
+                    <h3>1. Selección de Perfil</h3>
+                    <p>Acceda a nuestro directorio clasificado. Filtre por sector industrial, área de especialidad (Finanzas, Operaciones, Estrategia) y honorarios por hora.</p>
+                </div>
+            </div>
+            <div class="process-step">
+                <div class="step-icon"><i class="fa-regular fa-calendar-check"></i></div>
+                <div class="step-content">
+                    <h3>2. Programación Estructurada</h3>
+                    <p>Reserve un espacio en la agenda del consultor. Proporcione un resumen ejecutivo de los temas a tratar para asegurar la preparación previa a la sesión.</p>
+                </div>
+            </div>
+            <div class="process-step">
+                <div class="step-icon"><i class="fa-solid fa-desktop"></i></div>
+                <div class="step-content">
+                    <h3>3. Sesión de Consultoría</h3>
+                    <p>Conéctese a través de nuestro entorno virtual seguro. Al finalizar, califique la sesión para mantener los estándares de calidad de nuestra red.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mentors Teaser Section -->
+    <section class="mentors-teaser bg-light" style="padding: 5rem 0; border-top: 1px solid var(--border);">
+        <div class="container text-center" style="text-align: center;">
+            <h2 style="margin-bottom: 2rem;">Conozca a Nuestros Consejeros</h2>
+            <p style="max-width: 600px; margin: 0 auto 3rem;">Nuestra red está compuesta por Ex-CEOs, Directores de Nivel C, y líderes corporativos rigurosamente evaluados para garantizar consultoría accionable de alto nivel.</p>
+            <a href="pages/mentores.html" class="btn btn-primary btn-large">Ver Directorio Completo <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-box">
+                <div class="cta-content">
+                    <h2>Inicie su proceso de mentoría hoy</h2>
+                    <p>Únase a la red donde la experiencia corporativa impulsa el talento emergente.</p>
+                </div>
+                <div class="cta-actions">
+                    <button class="btn btn-primary btn-large" onclick="openModal('register')">Crear Cuenta Profesional</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <i class="fa-solid fa-bridge"></i> Mentor<span>Bridge</span>
+                </a>
+                <p class="company-desc">Fomentando la transferencia de conocimiento intergeneracional en el ámbito corporativo.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>Servicios</h3>
+                <a href="pages/mentores.html">Directorio de Consultores</a>
+                <a href="#como-funciona">Metodología</a>
+                <a href="pages/resenas.html">Reseñas y Casos Clínicos</a>
+            </div>
+            <div class="footer-links">
+                <h3>Institucional</h3>
+                <a href="#">Acerca de Nosotros</a>
+                <a href="#">Gobierno Corporativo</a>
+                <a href="#">Prensa</a>
+                <a href="#">Contacto</a>
+            </div>
+            <div class="footer-links">
+                <h3>Legal</h3>
+                <a href="#">Términos y Condiciones</a>
+                <a href="#">Aviso de Privacidad</a>
+                <a href="#">Política de Compliance</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Mentor Bridge Corporate Solutions. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div class="modal-overlay" id="modal-overlay">
+        <!-- Generic forms for Login/Register -->
+        <div class="modal-content card" id="form-modal">
+            <div class="modal-header">
+                <h2 id="modal-title">Acceso al Portal</h2>
+                <button class="close-modal" onclick="closeModal()"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="modal-body">
+                <p id="modal-subtitle" class="modal-desc">Ingrese sus credenciales corporativas</p>
+                
+                <form id="simulation-form" onsubmit="handleFormSubmit(event)">
+                    <div class="form-group">
+                        <label>Correo electrónico institucional</label>
+                        <input type="email" required placeholder="nombre@empresa.com">
+                    </div>
+                    <div class="form-group" id="password-group">
+                        <label>Contraseña</label>
+                        <input type="password" required placeholder="••••••••">
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block" id="modal-submit-btn">Ingresar</button>
+                </form>
+                <div class="modal-footer">
+                    <p id="modal-switch-text">¿Requiere acceso? <a href="#" onclick="switchModalMode()">Solicitar registro</a></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Success Toast simulation -->
+        <div class="modal-content card hidden" id="success-modal" style="text-align: center; padding: 40px;">
+            <div class="success-icon" style="font-size: 3rem; color: #15803d; margin-bottom: 20px;">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <h2>Operación Exitosa</h2>
+            <p style="margin: 15px 0; color: #475569;">Su solicitud ha sido procesada correctamente. En breve recibirá un correo de confirmación.</p>
+            <button class="btn btn-primary" onclick="closeModal()">Cerrar Ventana</button>
+        </div>
+    </div>
+
+    <!-- Base JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>
